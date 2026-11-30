@@ -1,36 +1,80 @@
 {
   "version": "2.0",
-  "dataset_id": "on009147",
-  "source": "openneuro",
-  "source_id": "ds009147",
+  "pipeline_stage": "validated",
   "title": "Production effect in a remember/know paradigm: continuous EEG during study (aloud vs. silent reading) and recognition test",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Alexis Kulin": {},
     "Kilian-Alexander Jahn": {},
     "Angela Canda": {},
     "Grit Herzmann": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009147.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on009147",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on009147",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.9.0",
-  "recording_modality": [
-    "eeg"
-  ],
-  "datatypes": [
-    "eeg"
   ],
   "funding_references": [
     {
       "funder_name": "No external funding"
     }
   ],
-  "acknowledgements": "n/a"
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Continuous 31-channel EEG recorded from 38 undergraduate participants performing a production-effect study phase (words read aloud vs. silently, cued by ink colour) followed by a remember/know recognition test with 240 old and 120 new words. The dataset includes trial-level events (condition, response, reaction time, subsequent memory, signal-detection outcome), de-identified E-Prime exports, stimulus lists with lexical norms, and conversion code. It supports investigation of how production modulates neural correlates of memory encoding and retrieval.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier using 31 active electrodes in an EasyCap cap (online reference Fp1, ground AFz, impedances below 15 kOhm) at a 500 Hz sampling rate. Study trials presented words for 2000 ms in yellow or blue ink indicating aloud or silent reading, in 4 blocks of 60 words. The test phase presented old and new words in 6 blocks of 60 with remember/know/new judgments. Data were converted to BIDS using MNE-BIDS.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "production effect"
+    },
+    {
+      "term": "remember/know"
+    },
+    {
+      "term": "recognition memory"
+    },
+    {
+      "term": "subsequent memory effect"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "Memory",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
+    }
+  ],
+  "source_hash": "810e64fc2956975cf34d1c3f32fa6be8786e5aa8249616f680ba661d85128e27"
 }
