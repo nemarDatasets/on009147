@@ -1,0 +1,32 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description	reference	impedance
+Fz	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	1
+F3	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	2
+F7	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	2
+FT9	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	6
+FC5	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	2
+FC1	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	4
+C3	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	1
+T7	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	13
+TP9	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	7
+CP5	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	8
+CP1	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	9
+Pz	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	10
+P3	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	8
+P7	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	5
+O1	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	8
+Oz	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	12
+O2	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	15
+P4	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	1
+P8	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	17
+TP10	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	6
+CP6	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	4
+CP2	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	0
+Cz	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	0
+C4	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	0
+T8	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	5
+FT10	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	4
+FC6	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	2
+FC2	EEG	µV	0.01	100	n/a	500.0	bad	high-amplitude noise throughout the recording (SD > 300 uV after average reference)	Fp1	1
+F4	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	3
+F8	EEG	µV	0.01	100	n/a	500.0	good	n/a	Fp1	1
+Fp2	EEG	µV	0.01	100	Fp2: no dedicated EOG was recorded; Fp1 (reference) and Fp2 were used for ocular correction	500.0	bad	high-amplitude noise throughout the recording (SD > 200 uV after average reference)	Fp1	12

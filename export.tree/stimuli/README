@@ -1,0 +1,8 @@
+word_lists.tsv
+  The three 120-word lists used in the experiment with lexical norms (Length, SUBTLWF and
+  LgSUBTLWF word frequency, Concreteness_Rating, NSyll, POS) and the source study each word was
+  taken from. For every participant each list served as the aloud, silent or new set
+  (participants.tsv: list_aloud, list_silent, list_new). In events.tsv, value = 100 + list_index.
+practice_words.tsv
+  Words of the practice block (not recorded with EEG markers). Note that MANNER and JEWEL also
+  occur in the main lists.
