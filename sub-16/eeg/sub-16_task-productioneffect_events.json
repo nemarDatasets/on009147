@@ -1,0 +1,86 @@
+{
+  "sample": {
+    "Description": "Onset in samples (0-based) at the file's sampling rate. Onsets of word events are the word markers (S101-S220) sent at stimulus onset, onsets of response events the response markers. Duration is the display time of the word (2.0 s; at test the word was replaced by the response options after 2.0 s) and 0 for key presses."
+  },
+  "trial_type": {
+    "Description": "Event class.",
+    "Levels": {
+      "study_aloud": "study word to be read aloud",
+      "study_silent": "study word to be read silently",
+      "test_aloud": "test word that had been read aloud at study",
+      "test_silent": "test word that had been read silently at study",
+      "test_new": "unstudied test word",
+      "response": "remember/know/new key press in the test phase"
+    }
+  },
+  "value": {
+    "Description": "Original marker value in the .vmrk file. Word events: 100 + index of the word in its stimulus list (S101-S220; the list is given in stimulus_list). Response events: 3, 4, 9 or 10 for keyboard keys 2, 3, 8 and 9. The marker file additionally contains a condition marker (S5 aloud, S6 silent, S7 new) and a phase marker (S11 study, S12 test) about 50 and 100 ms after every word marker; these are redundant with the condition and phase columns and are not repeated here. In this recording the response markers were S3=key 2, S4=key 3, S10=key 9."
+  },
+  "phase": {
+    "Description": "Experimental phase.",
+    "Levels": {
+      "study": "study phase",
+      "test": "recognition test"
+    }
+  },
+  "block": {
+    "Description": "Block number within the phase (study: 1-4, test: 1-6); blocks were separated by self-paced breaks."
+  },
+  "trial": {
+    "Description": "Trial number within the phase (study 1-240, test 1-360). Response events carry the trial number of the word they belong to."
+  },
+  "condition": {
+    "Description": "Production condition of the word.",
+    "Levels": {
+      "aloud": "read aloud at study",
+      "silent": "read silently at study",
+      "new": "not studied (test phase only)"
+    }
+  },
+  "word": {
+    "Description": "The word shown (upper case). See stimuli/word_lists.tsv for lexical norms."
+  },
+  "stimulus_list": {
+    "Description": "Stimulus list (1-3) the word belongs to. Lists were assigned to the aloud, silent and new conditions in counterbalanced fashion (see participants.tsv)."
+  },
+  "list_index": {
+    "Description": "Position of the word in its stimulus list (1-120); value = 100 + list_index."
+  },
+  "ink_color": {
+    "Description": "Ink colour of the word (study phase: yellow or blue, assignment to aloud/silent counterbalanced, see participants.tsv; test phase: black)."
+  },
+  "response_key": {
+    "Description": "Keyboard key pressed (2, 3, 8 or 9). The key-to-judgement mapping was counterbalanced (participants.tsv, column response_key_mapping)."
+  },
+  "response": {
+    "Description": "Recognition judgement given to the word in the test phase.",
+    "Levels": {
+      "remember": "old, recollected with details",
+      "know": "old, familiar without details",
+      "new": "judged as not studied"
+    }
+  },
+  "response_time": {
+    "Description": "Response time in seconds measured from the onset of the response options, which appeared 2.0 s after word onset (E-Prime RMResponse.RT / 1000).",
+    "Units": "s"
+  },
+  "subsequent_memory": {
+    "Description": "Study-phase words only: judgement the same word received in the test phase.",
+    "Levels": {
+      "remember": "later judged remember",
+      "know": "later judged know",
+      "forgotten": "later judged new (miss)"
+    }
+  },
+  "memory_outcome": {
+    "Description": "Test-phase words only: signal-detection outcome of the response.",
+    "Levels": {
+      "hit_remember": "studied word judged remember",
+      "hit_know": "studied word judged know",
+      "miss": "studied word judged new",
+      "false_alarm_remember": "new word judged remember",
+      "false_alarm_know": "new word judged know",
+      "correct_rejection": "new word judged new"
+    }
+  }
+}

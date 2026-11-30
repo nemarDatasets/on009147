@@ -1,0 +1,14 @@
+Derived data underlying the statistics in the article.
+
+behavior.tsv / .json
+  Per-participant proportions and counts of remember / know / new responses for aloud, silent and
+  new words (Table S1 of the article), hit and false-alarm rates, IRK familiarity estimates and d'.
+  All 38 participants; included_in_analysis marks the 28-participant ERP sample. For sub-35 the counts
+  were taken from the response markers of the EEG recording (see behavior_source).
+
+erp_mean_amplitudes.tsv / .json
+  Mean ERP amplitudes (uV) per participant, phase, time window, condition, memory cell and electrode
+  for the 28 included participants, exported from BrainVision Analyzer 2.3 (average reference,
+  -200 to 0 ms baseline, 40 Hz low-pass, ocular ICA correction, +/-100 uV artifact rejection).
+  These are the values entered into the ANOVAs reported in the article (P300 and Dm in the study
+  phase; FN400 and LPC in the test phase).

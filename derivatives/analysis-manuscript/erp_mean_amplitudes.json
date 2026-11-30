@@ -1,0 +1,24 @@
+{
+  "participant_id": {
+    "Description": "Participant (28 participants of the ERP sample)."
+  },
+  "phase": {
+    "Description": "study = encoding phase (Dm/P300), test = retrieval phase (FN400/LPC)."
+  },
+  "time_window_ms": {
+    "Description": "Time window after word onset over which the ERP was averaged (ms)."
+  },
+  "condition": {
+    "Description": "Production condition at study (aloud/silent). For correct rejections, the new words were split into two halves that were assigned to the aloud and silent columns."
+  },
+  "memory": {
+    "Description": "Study phase: subsequent test response to the word (remember, know, forgotten = later judged new). Test phase: response (remember, know) or correct_rejection."
+  },
+  "channel": {
+    "Description": "Electrode (average reference; Fp1 reconstructed as implicit channel)."
+  },
+  "mean_amplitude_uV": {
+    "Description": "Mean amplitude in microvolts, baseline -200 to 0 ms, 40 Hz low-pass, ocular ICA correction, artifact rejection at +/-100 uV (BrainVision Analyzer 2.3).",
+    "Units": "uV"
+  }
+}
