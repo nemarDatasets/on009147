@@ -1,81 +1,36 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "dataset_id": "on009147",
+  "source": "openneuro",
+  "source_id": "ds009147",
   "title": "Production effect in a remember/know paradigm: continuous EEG during study (aloud vs. silent reading) and recognition test",
-  "description": "Continuous 31-channel EEG recorded from 38 undergraduate participants during a production-effect study phase, in which words were read aloud or silently according to ink colour. A remember/know recognition test with 240 old and 120 new words followed. Trial-level information (condition, response, reaction time, subsequent memory, signal-detection outcome) is provided in events files, with de-identified E-Prime exports and word lists with lexical norms. The data support analyses of ERP subsequent-memory and recognition effects of production.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp system using 31 active electrodes in an EasyCap cap (online reference Fp1, ground AFz) at 500 Hz, with impedances below 15 kOhm. The study phase used 4 blocks of 60 words read aloud or silently, cued by yellow or blue ink. The test phase used 6 blocks of 60 words with remember/know/new judgements. Study and test phases were recorded in a single continuous recording per participant.",
-  "license": "CC0",
-  "dataset_type": "raw",
   "authors": {
     "Alexis Kulin": {},
     "Kilian-Alexander Jahn": {},
     "Angela Canda": {},
     "Grit Herzmann": {}
   },
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "production effect"
-    },
-    {
-      "term": "recognition memory"
-    },
-    {
-      "term": "remember/know"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "subsequent memory"
-    },
-    {
-      "term": "Memory",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
-    }
-  ],
+  "license": "CC0",
+  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009147.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on009147",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on009147",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "IsIdenticalTo"
     }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.9.0",
+  "recording_modality": [
+    "eeg"
+  ],
+  "datatypes": [
+    "eeg"
   ],
   "funding_references": [
     {
       "funder_name": "No external funding"
     }
   ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "5.72 GB (117 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".md",
-    ".py",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "810e64fc2956975cf34d1c3f32fa6be8786e5aa8249616f680ba661d85128e27"
+  "acknowledgements": "n/a"
 }
