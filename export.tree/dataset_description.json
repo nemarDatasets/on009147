@@ -1,0 +1,37 @@
+{
+    "Name": "Production effect in a remember/know paradigm: continuous EEG during study (aloud vs. silent reading) and recognition test",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+        "Alexis Kulin",
+        "Kilian-Alexander Jahn",
+        "Angela Canda",
+        "Grit Herzmann"
+    ],
+    "Acknowledgements": "n/a",
+    "HowToAcknowledge": "Please cite the dataset DOI and the associated article: Kulin, A., Jahn, K.-A., Canda, A., & Herzmann, G. Production modulates neural correlates of memory encoding but not retrieval: ERP subsequent-memory and remember/know evidence for the production effect.",
+    "Funding": [
+        "No external funding"
+    ],
+    "EthicsApprovals": [
+        "The College of Wooster Human Subjects Research Committee, protocol 2025/06/1"
+    ],
+    "ReferencesAndLinks": [],
+    "GeneratedBy": [
+        {
+            "Name": "pe_bids_convert.py",
+            "Version": "1.0",
+            "Description": "Custom conversion from BrainVision/PyCorder and E-Prime exports using MNE-BIDS; the script is included in code/pe_bids_convert.py"
+        },
+        {
+            "Name": "MNE-BIDS",
+            "Version": "0.20.0"
+        },
+        {
+            "Name": "MNE-Python",
+            "Version": "1.13.2"
+        }
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds009147.v1.0.0"
+}

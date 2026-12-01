@@ -1,0 +1,39 @@
+participant_id	age	sex	handedness	included_in_analysis	exclusion_reason	response_key_mapping	aloud_color	list_aloud	list_silent	list_new	eeg_sampling_frequency	eeg_recording_software
+sub-01	21	F	R	no	trial counts < 14 in at least one cell	A	yellow	1	2	3	500	PyCorder
+sub-02	20	M	R	yes	n/a	A	blue	1	2	3	500	PyCorder
+sub-03	20	M	R	yes	n/a	A	yellow	2	3	1	500	PyCorder
+sub-04	21	F	R	yes	n/a	A	blue	2	3	1	500	PyCorder
+sub-05	19	M	R	yes	n/a	A	yellow	3	1	2	500	PyCorder
+sub-06	20	M	R	yes	n/a	A	blue	3	1	2	500	PyCorder
+sub-07	21	F	R	yes	n/a	B	yellow	1	2	3	500	PyCorder
+sub-08	20	F	R	yes	n/a	B	blue	1	2	3	500	PyCorder
+sub-09	21	F	R	yes	n/a	B	yellow	2	3	1	500	PyCorder
+sub-10	21	F	R	yes	n/a	B	blue	2	3	1	500	PyCorder
+sub-11	23	F	R	yes	n/a	B	yellow	3	1	2	500	PyCorder
+sub-12	23	M	R	yes	n/a	B	blue	3	1	2	500	PyCorder
+sub-13	18	M	R	yes	n/a	A	yellow	1	2	3	500	PyCorder
+sub-14	21	M	R	no	outlier, too few correct rejections	A	blue	1	2	3	500	PyCorder
+sub-15	21	F	R	no	trial counts < 14 in at least one cell	A	yellow	2	3	1	500	PyCorder
+sub-16	20	M	R	yes	n/a	A	blue	2	3	1	500	PyCorder
+sub-17	20	M	R	yes	n/a	A	yellow	3	1	2	500	PyCorder
+sub-18	18	M	R	yes	n/a	A	blue	3	1	2	500	PyCorder
+sub-19	21	F	R	yes	n/a	B	yellow	1	2	3	500	PyCorder
+sub-20	18	M	R	yes	n/a	B	blue	1	2	3	500	PyCorder
+sub-21	19	F	R	yes	n/a	B	yellow	2	3	1	500	PyCorder
+sub-22	25	M	R	no	trial counts < 14 in at least one cell	B	blue	2	3	1	500	PyCorder
+sub-23	19	F	R	yes	n/a	B	yellow	3	1	2	500	PyCorder
+sub-24	20	M	L	no	trial counts < 14 in at least one cell	B	blue	3	1	2	500	PyCorder
+sub-25	22	F	R	yes	n/a	A	yellow	1	2	3	500	PyCorder
+sub-26	21	F	R	yes	n/a	A	blue	1	2	3	500	BrainVision Recorder
+sub-27	22	F	R	no	trial counts < 14 in at least one cell	A	yellow	2	3	1	500	BrainVision Recorder
+sub-28	21	M	R	yes	n/a	A	blue	2	3	1	500	BrainVision Recorder
+sub-29	25	M	R	no	trial counts < 14 in at least one cell	A	yellow	3	1	2	500	BrainVision Recorder
+sub-30	19	F	R	no	trial counts < 14 in at least one cell	A	blue	3	1	2	500	BrainVision Recorder
+sub-31	18	M	R	yes	n/a	B	yellow	1	2	3	500	BrainVision Recorder
+sub-32	18	F	A	no	trial counts < 14 in at least one cell	B	blue	1	2	3	500	BrainVision Recorder
+sub-33	22	F	R	yes	n/a	B	yellow	2	3	1	500	BrainVision Recorder
+sub-34	20	F	L	yes	n/a	B	blue	2	3	1	500	BrainVision Recorder
+sub-35	21	F	R	yes	n/a	B	yellow	3	1	2	500	BrainVision Recorder
+sub-36	21	F	R	yes	n/a	B	blue	3	1	2	500	BrainVision Recorder
+sub-37	19	F	L	yes	n/a	A	yellow	1	2	3	500	BrainVision Recorder
+sub-38	19	F	R	no	trial counts < 14 in at least one cell	A	blue	1	2	3	500	BrainVision Recorder
