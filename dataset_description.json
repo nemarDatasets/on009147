@@ -33,12 +33,13 @@
       "Version": "1.13.2"
     }
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds009147.v1.0.0",
+  "DatasetDOI": "10.82901/nemar.on009147",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds009147.v1.0.0",
       "URL": "https://openneuro.org/datasets/ds009147/versions/1.0.0",
       "Version": "1.0.0"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
