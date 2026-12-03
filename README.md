@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on009147-blue)](https://doi.org/10.82901/nemar.on009147)
+
 # Production effect in a remember/know paradigm: continuous EEG during study (aloud vs. silent reading) and recognition test
 
 Continuous 31-channel EEG (actiCHamp, Brain Products; online reference Fp1, ground AFz) from
