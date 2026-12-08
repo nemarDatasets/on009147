@@ -6,6 +6,25 @@
   "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier and active electrodes in an EasyCap cap (31 channels, online reference Fp1, ground AFz) at 500 Hz, with impedances below 15 kOhm. Study trials presented words for 2000 ms in yellow or blue ink, cueing reading aloud or silently. Test trials presented black-ink words followed by remember/know/new response options. Data were converted to BIDS with MNE-BIDS.",
   "license": "CC0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "5.7 GB (117 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "55e7243aef31283fd05bd58bd5197c50ef6293c9135776ac4a2f581beba831f8",
   "authors": {
     "Alexis Kulin": {},
     "Kilian-Alexander Jahn": {},
@@ -58,24 +77,5 @@
     {
       "funder_name": "No external funding"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "5.72 GB (117 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".md",
-    ".py",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "55e7243aef31283fd05bd58bd5197c50ef6293c9135776ac4a2f581beba831f8"
+  ]
 }
