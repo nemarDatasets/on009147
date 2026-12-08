@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Production effect in a remember/know paradigm: continuous EEG during study (aloud vs. silent reading) and recognition test",
-  "description": "Continuous 31-channel EEG recorded from 38 undergraduate participants performing a production-effect study phase (words read aloud vs. silently, cued by ink colour) followed by a remember/know recognition test with 240 old and 120 new words. The dataset includes trial-level events with subsequent-memory and signal-detection outcomes, de-identified E-Prime exports, and stimulus lists. It supports investigation of how production modulates neural correlates of memory encoding and retrieval.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp system (31 active electrodes, online reference Fp1, ground AFz, 500 Hz sampling rate, impedances below 15 kOhm). Study and test phases were recorded in a single continuous session using PyCorder or BrainVision Recorder. Study trials presented words for 2000 ms in yellow or blue ink (aloud or silent reading), and test trials presented black-ink words followed by remember/know/new responses.",
+  "description": "Continuous 31-channel EEG recorded from 38 undergraduate participants performing a production-effect study phase, in which words were read aloud or silently, followed by a remember/know recognition test with 240 old and 120 new words. Study and test phases are stored in a single continuous recording per participant, with trial-level events covering condition, response, reaction time, subsequent memory and signal-detection outcome. The dataset supports investigation of how production modulates the neural correlates of memory encoding and retrieval.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier and active electrodes in an EasyCap cap (31 channels, online reference Fp1, ground AFz) at 500 Hz, with impedances below 15 kOhm. Study trials presented words for 2000 ms in yellow or blue ink, cueing reading aloud or silently. Test trials presented black-ink words followed by remember/know/new response options. Data were converted to BIDS with MNE-BIDS.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -26,13 +26,15 @@
       "term": "remember/know"
     },
     {
-      "term": "subsequent memory"
-    },
-    {
       "term": "event-related potentials"
     },
     {
-      "term": "Memory"
+      "term": "subsequent memory effect"
+    },
+    {
+      "term": "Memory",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
     }
   ],
   "related_identifiers": [
